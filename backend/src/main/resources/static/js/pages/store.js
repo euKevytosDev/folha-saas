@@ -119,7 +119,7 @@ function renderStorefrontHeader(store) {
             const hint = nextOpenHint(store.openingHours, store.timezone);
             if (store.scheduleWhenClosed) {
                 els.closedBanner.textContent = hint
-                    ? `Loja fechada no momento. ${hint}. Seu carrinho fica salvo: cancele ou agende para a abertura.`
+                    ? `Loja fechada no momento. ${hint}. Faça seu pedido e faremos o envio quando a loja abrir.`
                     : "Loja fechada no momento. Seu carrinho fica salvo: cancele ou agende para a abertura.";
             } else {
                 els.closedBanner.textContent = hint
